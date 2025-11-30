@@ -1,0 +1,10 @@
+llama-cpp-python
+langchain-core
+langchain-community
+chromadb
+sentence-transformers
+numpy
+colorama
+python-dotenv
+requests
+beautifulsoup4

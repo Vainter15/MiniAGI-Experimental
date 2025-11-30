@@ -1,0 +1,8 @@
+venv/
+App/
+.env
+*.gguf
+__pycache__/
+Sandbox/
+History/
+Research/
